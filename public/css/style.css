@@ -8,9 +8,9 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding: 12px 24px;
+  padding: 16px 24px;
   background-color: #ffffff;
-  border-bottom: 3px solid #00aeeF;
+  border-bottom: 4px solid #00aeeF;
 }
 
 .header-brand {
@@ -21,8 +21,8 @@ body {
 }
 
 #logo {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   display: block;
 }
 
@@ -48,7 +48,12 @@ body {
   font-weight: 600;
   white-space: nowrap;
   padding: 6px 0;
-  border-bottom: 2px solid transparent;
+  border-bottom: 2.5px solid transparent;
+  transition: border-bottom-color 0.2s ease;
+}
+
+.links:hover {
+  border-bottom-color: #1e242b73;
 }
 
 .links.is-active {
@@ -92,4 +97,45 @@ body {
 #logout:hover {
     background-color: #C82333;
     color: #f4f6f9;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .header-brand {
+    justify-content: flex-start;
+  }
+
+  .header-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .links {
+    padding: 6px 0;
+    border-bottom: none;
+    border-left: 4px solid transparent;
+    padding-left: 10px;
+  }
+
+  .links.is-active,
+  .links:hover,
+  .links:focus-visible {
+    border-bottom-color: transparent;
+    border-left-color: #1e242b; /* barra verticale a sinistra come nel mockup */
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: space-between; /* Erasmus Incoming a sinistra, Esci a destra */
+  }
 }
