@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 24px;
+  background-color: #ffffff;
+  border-bottom: 3px solid #00aeeF;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+#logo {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+#title {
+  margin: 0;
+  padding-left: 0;
+  font-family: "Kelson-Sans", "Lato", sans-serif;
+  font-size: 2rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.links {
+  text-decoration: none;
+  color: #1e242b;
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.links.is-active {
+  border-bottom-color: #1e242b; /* underline della pagina corrente */
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+#role {
+  margin: 0;
+  padding: 8px 18px;
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  background-color: #f4f6f9;
+  border-radius: 999px;
+}
+
+#logout {
+  padding: 8px 18px;
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: #1e242b;
+  background-color: #ffffff;
+  border: 1.5px solid #1e242b;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, color 0.3s ease;
+}
+
+#logout:hover {
+    background-color: #C82333;
+    color: #f4f6f9;
+}
