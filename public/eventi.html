@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eventi</title>
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
 
@@ -28,13 +29,87 @@
             </div>
     </header>
 
-    <main>
+    <main class="events-page">
+        <h2 class="page-title">Catalogo eventi</h2>
 
+        <!-- Barra di ricerca e filtri -->
+        <section class="filters-bar" aria-label="Filtri eventi">
+            <input type="search" id="search-events" class="filter-input" placeholder="Cerca evento..."/>
+
+            <select id="filter-date" class="filter-select" aria-label="Filtra per data">
+                <option value="all">Tutte le date</option>
+                <option value="upcoming">Prossimi giorni</option>
+                <option value="weekend">Weekend</option>
+            </select>
+
+            <select id="filter-spots" class="filter-select" aria-label="Filtra per disponibilità">
+                <option value="available">Posti disponibili</option>
+                <option value="all">Tutti gli eventi</option>
+                <option value="enrolled">Già iscritto</option>
+            </select>
+        </section>
+
+        <!-- Griglia eventi -->
+        <section class="events-grid" id="events-grid">
+            <!-- Card 1: Iscritto -->
+            <article class="event-card">
+              <div class="event-card-header">
+                <h3 class="event-title">Welcome Party</h3>
+                <span class="badge badge-enrolled">Iscritto</span>
+              </div>
+            
+              <div class="event-details">
+                <p>Ven 12 Mar &middot; 21:00</p>
+                <p>Centro storico, Perugia</p>
+                <p>Quota: &euro; 5,00</p>
+              </div>
+            
+              <p class="event-spots">18 / 40 posti</p>
+            
+              <button type="button" class="btn btn-danger">Disiscriviti</button>
+            </article>
+
+            <!-- Card 2: Ultimi posti -->
+            <article class="event-card">
+              <div class="event-card-header">
+                <h3 class="event-title">Gita ad Assisi</h3>
+                <span class="badge badge-warning">Ultimi posti</span>
+              </div>
+            
+              <div class="event-details">
+                <p>Sab 13 Mar &middot; 09:00</p>
+                <p>Ritrovo: stazione Fontivegge</p>
+                <p>Quota: &euro; 12,00</p>
+              </div>
+            
+              <p class="event-spots">28 / 30 posti</p>
+            
+              <button type="button" class="btn btn-primary">Iscriviti</button>
+            </article>
+
+            <!-- Card 3: Standard -->
+            <article class="event-card">
+              <div class="event-card-header">
+                <h3 class="event-title">Aperitivo Internazionale</h3>
+              </div>
+          
+              <div class="event-details">
+                <p>Dom 14 Mar &middot; 18:30</p>
+                <p>Piazza IV Novembre</p>
+                <p>Quota: gratuito</p>
+              </div>
+          
+              <p class="event-spots">9 / 50 posti</p>
+          
+              <button type="button" class="btn btn-primary">Iscriviti</button>
+            </article>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <p>&copy; ESN Jupiter – Piattaforma gestionale per studenti Erasmus</p>
+        <p>&copy; ESN Jupiter - Piattaforma gestionale per studenti Erasmus</p>
     </footer>
 
+    <script src="js/eventi.js"></script>
 </body>
 </html>
