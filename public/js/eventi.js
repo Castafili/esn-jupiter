@@ -1,5 +1,5 @@
 // Simulazione ruolo utente: cambia in "staff" per testare la vista admin/staff
-const currentUserRole = "erasmus"; // "erasmus" | "staff"
+const currentUserRole = "staff"; // "erasmus" | "staff"
 
 // Dati mock (in futuro arriveranno dal backend/DB via fetch)
 let events = [
