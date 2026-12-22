@@ -283,6 +283,195 @@ header a {
   margin: 0;
 }
 
+/* Utenti */
+
+
+.users-card,
+.users-card *,
+.form-group input,
+.form-group select {
+  box-sizing: border-box;
+}
+
+
+.users-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+  font-family: "Lato", sans-serif;
+}
+
+.users-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.users-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.section-title {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e242b;
+}
+
+/* Form inserimento / modifica studente */
+.user-form {
+  width: 100%;
+  min-width: 0;
+  gap: 22px;
+}
+
+.user-form button {
+    margin-top: 10px;
+}
+
+.form-row {
+display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 14px;
+}
+
+.form-group {
+display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  margin-top: 10px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  font-family: "Lato", sans-serif;
+  font-size: 0.95rem;
+  color: #1e242b;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #00a8e8;
+  box-shadow: 0 0 0 3px rgba(0, 168, 232, 0.15);
+}
+
+/* Ricerca e tabella */
+.users-search-full {
+  max-width: 100%;
+  height: 44px;
+  margin-bottom: 18px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.users-table thead th {
+  background-color: #f1f5f9;
+  color: #1e242b;
+  text-align: left;
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 12px 14px;
+  border-bottom: none;
+}
+
+.users-table tbody td {
+  padding: 14px;
+  vertical-align: middle;
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e242b;
+}
+
+.users-table tbody td:first-child {
+  background-color: #f8fafc;
+  font-weight: 700;
+}
+
+/* Badge ESNcard */
+.esn-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.esn-pill--active {
+  background-color: #7cc043;
+  color: #1e242b;
+}
+
+.esn-pill--inactive {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+/* Pulsanti riga */
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-edit {
+  width: auto;
+  margin-top: 0;
+  padding: 7px 14px;
+  font-size: 0.88rem;
+  border-radius: 8px;
+  background-color: #f47f20;
+}
+
+.btn-delete {
+  width: auto;
+  margin-top: 0;
+  padding: 7px 14px;
+  font-size: 0.88rem;
+  border-radius: 8px;
+  background-color: #c81e2b;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .users-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 /* Mobile */
 
@@ -335,5 +524,9 @@ header a {
   .events-grid {
     grid-template-columns: 1fr;
     gap: 16px;
+  }
+
+  .users-page {
+    padding: 20px 16px 36px;
   }
 }

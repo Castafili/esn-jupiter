@@ -28,9 +28,79 @@
             </div>
     </header>
 
-    <main>
+    <main class="users-page">
+      <h2 class="page-title">Gestione utenti</h2>
 
+      <div class="users-layout">
+        <!-- Colonna sinistra: form -->
+        <section class="users-card" aria-label="Nuovo studente Erasmus">
+          <h3 class="section-title">Nuovo studente Erasmus</h3>
+
+          <form id="student-form" class="user-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="student-name">Nome</label>
+                <input type="text" id="student-name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="student-surname">Cognome</label>
+                <input type="text" id="student-surname" name="surname" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="student-email">Email</label>
+              <input type="email" id="student-email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="student-country">Paese di origine</label>
+              <input type="text" id="student-country" name="country" required />
+            </div>
+
+            <div class="form-group">
+                <label for="student-esn-card">Codice ESNcard</label>
+                    <input type="text" id="student-esn-card" name="esnCard" placeholder="ESN-2041" maxlength="8" inputmode="numeric" pattern="^ESN-\d{4}$" autocomplete="off" spellcheck="false"  />
+            </div>
+
+            <div class="form-group">
+              <label for="student-password">Password iniziale</label>
+              <input type="password" id="student-password" name="password" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submit-student-btn">Aggiungi studente</button>
+          </form>
+        </section>
+
+        <!-- Colonna destra: tabella -->
+        <section class="users-card" aria-label="Studenti Erasmus">
+          <h3 class="section-title">Studenti Erasmus</h3>
+
+          <input
+            type="search"
+            id="search-students"
+            class="filter-input users-search-full"
+            placeholder="Cerca per nome, paese o ESNcard..."
+          />
+
+          <div class="table-responsive">
+            <table class="users-table">
+              <thead>
+                <tr>
+                  <th>Studente</th>
+                  <th>Paese</th>
+                  <th>ESNcard</th>
+                  <th>Azioni</th>
+                </tr>
+              </thead>
+              <tbody id="students-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
     </main>
+
+    <script src="js/utenti.js"></script>
 
     <footer class="site-footer">
         <p>&copy; ESN Jupiter - Piattaforma gestionale per studenti Erasmus</p>
